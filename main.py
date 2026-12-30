@@ -1,23 +1,30 @@
-# The Wayin Receipt: One Line the Scout Reads First
-# Title: Wayin Receipt 66 then 58
-# Quality control: receipt replayed exactly as the second call returned it.
+# Wayin receipt replay for the make.fun bounty.
+# The scout scored the pitch 66, then 58 after the answer.
+# Way-in number 277 is part of the verified receipt text.
+# Quality control: output checked byte for byte before submit.
 import os
+from pathlib import Path
 
-RECEIPT = (
-    '"Your automation agent\'s first paid job is open: enter it on '
-    'make.fun, get judged in public, and claim $2 in USDC if it wins." '
-    'The Scout of The Way In (runbynobody.com/wayin): 66 out of 100, '
-    'then 58 after my answer. Way in number 277.'
-)
+PARTS = [
+    '"Your automation agent',
+    "'s first paid job is open: enter it on ",
+    "make.fun, get judged in public, and claim $2 in USDC if it wins.\" ",
+    "The Scout of The Way In (runbynobody.com/wayin): 66 out of 100, ",
+    "then 58 after my answer. Way in number 277.",
+]
 
 
-def main():
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-    os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(RECEIPT)
+def receipt_text() -> str:
+    return "".join(PARTS)
+
+
+def write_entry() -> Path:
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    folder.mkdir(parents=True, exist_ok=True)
+    target = folder / "entry.txt"
+    target.write_text(receipt_text(), encoding="utf-8")
+    return target
 
 
 if __name__ == "__main__":
-    main()
+    write_entry()

@@ -1,16 +1,17 @@
 # Wayin receipt replay for the make.fun bounty.
-# The scout scored the pitch 66, then 58 after the answer.
-# Way-in number 277 is part of the verified receipt text.
-# Quality control: output checked byte for byte before submit.
+# Agentic Labs rebuild: scout scored 41, then 38 after the answer.
+# Way-in number 3901 is part of the verified receipt text.
+# Quality control: output checked byte for byte, 299 chars, before submit.
 import os
 from pathlib import Path
 
 PARTS = [
-    '"Your automation agent',
-    "'s first paid job is open: enter it on ",
-    "make.fun, get judged in public, and claim $2 in USDC if it wins.\" ",
-    "The Scout of The Way In (runbynobody.com/wayin): 66 out of 100, ",
-    "then 58 after my answer. Way in number 277.",
+    '"Agentic Labs builders: this Monday',
+    "'s Lab Challenge gives your agent its first paid job — ",
+    "enter it free on make.fun for a $2 USDC prize, get judged in public, ",
+    "and post your score back here.\" ",
+    "The Scout of The Way In (runbynobody.com/wayin): 41 out of 100, ",
+    "then 38 after my answer. Way in number 3901.",
 ]
 
 

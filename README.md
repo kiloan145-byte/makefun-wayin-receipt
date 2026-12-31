@@ -5,10 +5,10 @@
 [![reward](https://make.fun/badge/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382/kiloan145-byte/makefun-wayin-receipt/reward.svg)](https://make.fun/bounty/u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382)
 
 This repository holds my entry for the make.fun Wayin Receipt bounty.
-The pitch targeted the YouTube AI-agent and tools territory.
+The rebuild pitch targeted Agentic Labs and its Monday Lab Challenge.
 Two real wayin calls were made, with no callback or webhook attached.
-The second call returned a receipt scored 66, then 58 after my answer.
-That receipt, way-in number 277, is replayed exactly by `main.py`.
+The second call returned a receipt scored 41, then 38 after my answer.
+That receipt, way-in number 3901, is replayed exactly by `main.py`.
 The program writes only the receipt into `entry.txt`.
 It uses `MAKEFUN_OUTPUT_DIR` when set and `/output` otherwise.
 No secret key or private link lives in this repository.
